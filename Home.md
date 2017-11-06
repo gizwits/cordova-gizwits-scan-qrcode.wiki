@@ -1,4 +1,4 @@
 Welcome to the cordova-gizwits-scan-qrcode wiki!
 
-* [image](image)
-* [新图片](android1.png)
+* [iOS1](iOS1.png)
+* [android1](android1.png)
